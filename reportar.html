@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportar Incidente</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Reportar Incidente</h1>
+        <img src="assets/img/logo.png" alt="Logo Help Desk" width="100">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="reportar.html">Reportar Incidente</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Registro de Incidentes</h2>
+
+            <article>
+                <h3>Formulario de Registro</h3>
+
+                <form>
+
+                    <label for="titulo">Título del incidente:</label><br>
+                    <input type="text" id="titulo" name="titulo" required>
+
+                    <br><br>
+
+                    <label for="categoria">Categoría:</label><br>
+
+                    <select id="categoria" name="categoria">
+                        <option value="red">Red</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                    </select>
+
+                    <br><br>
+
+                    <label>Prioridad:</label><br>
+
+                    <input type="radio" id="alta" name="prioridad" value="alta">
+                    <label for="alta">Alta</label>
+
+                    <input type="radio" id="media" name="prioridad" value="media">
+                    <label for="media">Media</label>
+
+                    <input type="radio" id="baja" name="prioridad" value="baja">
+                    <label for="baja">Baja</label>
+
+                    <br><br>
+
+                    <label for="descripcion">Descripción:</label><br>
+
+                    <textarea id="descripcion" name="descripcion" rows="5" cols="40"></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Registrar Incidente</button>
+
+                </form>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Universidad Técnica de Manabí - 2026</p>
+    </footer>
+
+</body>
+
+</html>
